@@ -1,2 +1,2 @@
 # N-Chassis
-The new generation of vehicle simulation on Roblox.
+A new generation of vehicle simulation on Roblox.
